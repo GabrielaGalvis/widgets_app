@@ -14,7 +14,7 @@ class MenuItems {
   });
 }
 
-final menuItems = <MenuItems>[
+final appMenuItems = <MenuItems>[
   MenuItems(
     title: 'botones',
     subtitle: 'Varios botones en flutter',
