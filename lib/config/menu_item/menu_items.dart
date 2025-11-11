@@ -18,13 +18,13 @@ final appMenuItems = <MenuItems>[
   MenuItems(
     title: 'botones',
     subtitle: 'Varios botones en flutter',
-    link: '/botones',
+    link: '/buttons',
     icon: Icons.smart_button_outlined,
   ),
   MenuItems(
     title: 'Tarjetas',
     subtitle: 'Un contenedor',
-    link: '/card',
+    link: '/cards',
     icon: Icons.credit_card,
   ),
 ];

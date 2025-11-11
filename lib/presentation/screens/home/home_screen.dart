@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:widgets_app/config/menu_item/menu_items.dart';
+import 'package:widgets_app/presentation/screens/buttons/buttons_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -42,6 +43,11 @@ class _CustomListTile extends StatelessWidget {
       trailing: Icon(Icons.arrow_forward_ios_rounded, color: colors.primary),
       onTap: () {
         //TODO: hacer metodo
+        /* Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (context) => const ButtonsScreen()),
+        ); */
+
+        Navigator.pushNamed(context, menuItem.link);
       },
     );
   }
