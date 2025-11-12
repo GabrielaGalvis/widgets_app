@@ -18,7 +18,7 @@ class MainApp extends StatelessWidget {
       }, */
       routerConfig: appRouter,
       debugShowCheckedModeBanner: false,
-      theme: AppTheme(colorIndex: 0).getTheme(),
+      theme: AppTheme(colorIndex: 5).getTheme(),
     );
   }
 }
