@@ -3,6 +3,8 @@ import 'package:go_router/go_router.dart';
 import 'package:widgets_app/config/menu_item/menu_items.dart';
 
 class HomeScreen extends StatelessWidget {
+  static const String name = 'home_screen';
+
   const HomeScreen({super.key});
 
   @override
@@ -42,12 +44,14 @@ class _CustomListTile extends StatelessWidget {
       subtitle: Text(menuItem.subtitle),
       trailing: Icon(Icons.arrow_forward_ios_rounded, color: colors.primary),
       onTap: () {
-        //TODO: hacer metodo
         /* Navigator.of(context).push(
           MaterialPageRoute<void>(builder: (context) => const ButtonsScreen()),
         ); */
 
         //Navigator.pushNamed(context, menuItem.link);
+
+        // context.pushNamed(ButtonsScreen.name);
+
         context.push(menuItem.link);
       },
     );
