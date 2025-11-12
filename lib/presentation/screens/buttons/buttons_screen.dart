@@ -60,6 +60,8 @@ class _ButtonsView extends StatelessWidget {
               label: Text('Text icon'),
               icon: Icon(Icons.account_box_outlined),
             ),
+            //boton personalizado
+            _CustomButton(),
             IconButton(
               onPressed: () {},
               icon: Icon(Icons.app_registration_rounded),
@@ -73,6 +75,31 @@ class _ButtonsView extends StatelessWidget {
               icon: Icon(Icons.app_registration_rounded),
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+class _CustomButton extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+
+    //Material es el "papel" sobre el que los widgets Material (botones, tarjetas, listas, etc.) se dibujan y muestran sus efectos.
+    return ClipRRect(
+      borderRadius: BorderRadiusGeometry.circular(20),
+      //  Superficie donde se pinta el ripple
+      child: Material(
+        color: colors.primary,
+        // borderRadius: BorderRadius.circular(40),
+        //  Efecto táctil que usa esa superficie
+        child: InkWell(
+          onTap: () {},
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
+            child: Text('Hola mundo', style: TextStyle(color: Colors.white)),
+          ),
         ),
       ),
     );
